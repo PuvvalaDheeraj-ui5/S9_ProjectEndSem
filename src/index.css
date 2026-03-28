@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Instrument+Sans:wght@300;400;500&display=swap');
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --cream: #f5f0e8;
+  --paper: #ede8de;
+  --ink: #1a1612;
+  --ink-mid: #3d3730;
+  --ink-light: #8a8278;
+  --rule: #c8c0b0;
+  --accent: #c1440e;
+  --accent-pale: #f5e8e2;
+  --accent2: #2a5c8a;
+  --accent2-pale: #e2ecf5;
+  --success: #2a7a4e;
+  --danger: #c1440e;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+}
+
+body {
+  background: var(--cream);
+  color: var(--ink);
+  font-family: 'Instrument Sans', sans-serif;
+  font-size: 14px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}

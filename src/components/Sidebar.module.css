@@ -1,0 +1,161 @@
+.sidebar {
+  background: var(--ink);
+  color: var(--cream);
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow: hidden;
+}
+.sidebar::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  background: var(--accent);
+}
+
+.sideRule {
+  position: absolute;
+  right: 0; top: 0; bottom: 0;
+  width: 1px;
+  background: linear-gradient(
+    to bottom,
+    transparent,
+    rgba(245,240,232,0.1) 20%,
+    rgba(245,240,232,0.1) 80%,
+    transparent
+  );
+}
+
+/* Header */
+.header {
+  padding: 36px 28px 28px;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+.masthead {
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  font-weight: 900;
+  letter-spacing: -0.3px;
+  color: var(--cream);
+  text-transform: uppercase;
+  line-height: 1;
+  margin-bottom: 2px;
+}
+.mastheadSub {
+  font-size: 9px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: rgba(245,240,232,0.3);
+  margin-bottom: 28px;
+}
+.issuePct {
+  font-family: 'Playfair Display', serif;
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--accent);
+  line-height: 1;
+  margin-top: 8px;
+}
+.progressTrack {
+  height: 1px;
+  background: rgba(255,255,255,0.1);
+  margin: 10px 0 4px;
+  position: relative;
+  overflow: hidden;
+}
+.progressFill {
+  position: absolute;
+  left: 0; top: 0; bottom: 0;
+  background: var(--accent);
+  transition: width 0.6s cubic-bezier(0.4,0,0.2,1);
+}
+.issueLine {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 9px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba(245,240,232,0.3);
+  padding-top: 16px;
+  border-top: 1px solid rgba(255,255,255,0.06);
+}
+
+/* Chapter list */
+.chapterList {
+  flex: 1;
+  padding: 20px 0;
+  overflow-y: auto;
+}
+.chapterLabel {
+  font-size: 9px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: rgba(245,240,232,0.22);
+  padding: 0 28px 10px;
+}
+.chapterItem {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 13px 28px;
+  cursor: pointer;
+  border: none;
+  background: none;
+  width: 100%;
+  text-align: left;
+  transition: background 0.12s;
+  position: relative;
+  color: var(--cream);
+}
+.chapterItem:hover { background: rgba(255,255,255,0.04); }
+.chapterItem.active { background: rgba(193,68,14,0.12); }
+.chapterItem.active::before {
+  content: '';
+  position: absolute;
+  left: 0; top: 6px; bottom: 6px;
+  width: 2px;
+  background: var(--accent);
+  border-radius: 0 1px 1px 0;
+}
+.chapterItem.disabled {
+  opacity: 0.3;
+  cursor: default;
+  pointer-events: none;
+}
+.chNumber {
+  font-family: 'Playfair Display', serif;
+  font-size: 11px;
+  font-weight: 700;
+  color: rgba(245,240,232,0.18);
+  width: 20px;
+  flex-shrink: 0;
+  transition: color 0.15s;
+}
+.chapterItem.active .chNumber { color: var(--accent); }
+.chapterItem.completed .chNumber { color: var(--success); }
+.chBody { flex: 1; }
+.chTitle {
+  font-size: 11px;
+  font-weight: 500;
+  color: rgba(245,240,232,0.55);
+  transition: color 0.15s;
+  line-height: 1.3;
+}
+.chapterItem.active .chTitle { color: var(--cream); }
+.chDesc {
+  font-size: 10px;
+  color: rgba(245,240,232,0.22);
+  margin-top: 1px;
+}
+
+/* Footer */
+.footer {
+  padding: 20px 28px;
+  border-top: 1px solid rgba(255,255,255,0.06);
+  font-size: 9px;
+  color: rgba(245,240,232,0.18);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}

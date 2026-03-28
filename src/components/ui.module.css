@@ -1,0 +1,254 @@
+/* ── Editorial tag ── */
+.edTag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 9px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 18px;
+}
+.edTag::before {
+  content: '';
+  display: block;
+  width: 20px;
+  height: 1px;
+  background: var(--accent);
+}
+
+/* ── Display title ── */
+.displayTitle {
+  font-family: 'Playfair Display', serif;
+  font-size: 50px;
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -1.5px;
+  color: var(--ink);
+  margin-bottom: 6px;
+}
+.displayTitle em {
+  font-style: italic;
+  font-weight: 400;
+  color: var(--accent);
+}
+
+/* ── Divider rule ── */
+.headlineRule {
+  height: 1px;
+  background: var(--rule);
+  margin: 18px 0 16px;
+  position: relative;
+}
+.headlineRule::after {
+  content: '◆';
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 8px;
+  color: var(--rule);
+  background: var(--paper);
+  padding-left: 6px;
+}
+
+/* ── Deck text ── */
+.deckText {
+  font-size: 13px;
+  color: var(--ink-mid);
+  line-height: 1.75;
+  margin-bottom: 36px;
+  font-weight: 300;
+  max-width: 420px;
+}
+
+/* ── Form groups ── */
+.formGroup {
+  margin-bottom: 20px;
+}
+
+.fieldLabel {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 9px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ink-light);
+  margin-bottom: 7px;
+}
+.fieldLabel::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--rule);
+  opacity: 0.5;
+}
+
+.input,
+.select,
+.textarea {
+  width: 100%;
+  background: var(--cream);
+  border: 1px solid var(--rule);
+  border-bottom: 2px solid var(--ink-light);
+  border-radius: 0;
+  color: var(--ink);
+  font-family: 'Instrument Sans', sans-serif;
+  font-size: 14px;
+  padding: 11px 14px;
+  outline: none;
+  transition: border-color 0.15s, box-shadow 0.15s;
+  appearance: none;
+  -webkit-appearance: none;
+}
+.input:focus,
+.select:focus,
+.textarea:focus {
+  border-bottom-color: var(--accent);
+  box-shadow: 0 2px 0 var(--accent-pale);
+  background: #fff;
+}
+.input.error {
+  border-bottom-color: var(--danger);
+}
+
+.errText {
+  font-size: 10px;
+  color: var(--danger);
+  margin-top: 5px;
+  font-style: italic;
+}
+
+.select {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='10' viewBox='0 0 24 24' fill='none' stroke='%238a8278' stroke-width='2.5'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  padding-right: 36px;
+  cursor: pointer;
+}
+
+.textarea {
+  resize: vertical;
+  min-height: 90px;
+}
+
+/* ── Toggle grid ── */
+.toggleGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.toggleCard {
+  border: 1px solid var(--rule);
+  background: var(--cream);
+  padding: 12px 14px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: 'Instrument Sans', sans-serif;
+  font-size: 12px;
+  color: var(--ink-mid);
+  transition: all 0.12s;
+  text-align: left;
+}
+.toggleCard:hover {
+  border-color: var(--ink-light);
+  background: #fff;
+}
+.toggleCard.on {
+  border-color: var(--accent);
+  background: var(--accent-pale);
+  color: var(--accent);
+}
+
+.tcBox {
+  width: 14px;
+  height: 14px;
+  border: 1.5px solid currentColor;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 9px;
+}
+
+/* ── Avatar strip ── */
+.avatarStrip {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.avBtn {
+  width: 48px;
+  height: 48px;
+  border: 2px solid var(--rule);
+  background: var(--cream);
+  font-size: 22px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.12s;
+  border-radius: 2px;
+}
+.avBtn:hover {
+  border-color: var(--ink-light);
+  transform: scale(1.06);
+}
+.avBtn.on {
+  border-color: var(--accent);
+  background: var(--accent-pale);
+}
+
+/* ── Buttons ── */
+.btn {
+  font-family: 'Instrument Sans', sans-serif;
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  border: 1.5px solid var(--rule);
+  background: none;
+  color: var(--ink-light);
+  padding: 9px 20px;
+  cursor: pointer;
+  transition: all 0.12s;
+}
+.btn:hover {
+  border-color: var(--ink);
+  color: var(--ink);
+}
+.btn:disabled {
+  opacity: 0.3;
+  cursor: default;
+  pointer-events: none;
+}
+
+.btnPrimary {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--cream);
+  font-weight: 500;
+}
+.btnPrimary:hover {
+  background: var(--ink-mid);
+  border-color: var(--ink-mid);
+  color: var(--cream);
+}
+
+.skipBtn {
+  font-size: 10px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  color: var(--ink-light);
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-family: 'Instrument Sans', sans-serif;
+  transition: color 0.12s;
+}
+.skipBtn:hover {
+  color: var(--ink);
+}
